@@ -30,8 +30,14 @@ lists. Work happens on the `design` branch; don't change engine code in this pha
 - **Next topics, in order:** classes and capabilities; a character creator; the dungeon master
   as a visible virtual storyteller and judge. The remaining planned topics are listed in
   `design/README.md`.
-- **Git:** the owner asks for commits and pushes of design work explicitly. Pushing needs the
-  sandbox disabled (SSH key).
+- **Already chosen:** point-and-click, pure C++20, Dear ImGui first and then towards pure SDL. See
+  `design/technology.md`, which separates decisions from proposals.
+- **Git:** commit and push only when the owner explicitly asks, without AI attribution trailers.
+  Pushing may need the sandbox disabled (SSH key).
+- **Editing:** change files with the Edit/Write tools, not with scripts that rewrite them; the
+  owner wants changes that are easy to review.
+- **This repository is the only shared memory.** The owner works on several machines without the
+  chat history, so record decisions and open questions here, not only in chat or local memory.
 
 Update this section when the phase or the next topics change.
 

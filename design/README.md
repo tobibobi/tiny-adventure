@@ -24,6 +24,7 @@ file mixes settled and open parts:
 | File | Topic | Status |
 |---|---|---|
 | [rules.md](rules.md) | Starting rule set: checks, retries, character, character types and approaches, social, combat | leaning |
+| [technology.md](technology.md) | Platform, C++20, SDL/Dear ImGui, engine interface, v1 decisions that clash with v2 | mixed |
 
 Planned topics, not written yet: classes and capabilities, a character
 creator, the dungeon master as a visible virtual storyteller and judge,
