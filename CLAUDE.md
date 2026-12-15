@@ -16,6 +16,25 @@ its v1 decisions (text parser, LLM fallback hook, text output, darkness/grue, co
 line-based world format) are expected to change. Don't build new features on it until the v2
 architecture is decided.
 
+## Resume here (current phase: v2 design brainstorm)
+
+Start every session by reading `design/README.md` (index and status markers) and the files it
+lists. Work happens on the `design` branch; don't change engine code in this phase.
+
+- **Branches:** `v1` = C99 text engine + `docs/scenes-proposal.md`; `main` = C++20 port of it
+  (checkpoint); `design` = brainstorm notes in `design/`.
+- **How we work:** write ideas down extensively, one topic per file, messy is fine. Tag each file
+  (and mixed sections) `idea`/`open`/`leaning`/`decided`/`dropped`. Decisions get boiled down
+  later and the branch is squashed before implementation moves to `main`. Game rules come before
+  the world/script format and before the code shape.
+- **Next topics, in order:** classes and capabilities; a character creator; the dungeon master
+  as a visible virtual storyteller and judge. The remaining planned topics are listed in
+  `design/README.md`.
+- **Git:** the owner asks for commits and pushes of design work explicitly. Pushing needs the
+  sandbox disabled (SSH key).
+
+Update this section when the phase or the next topics change.
+
 ## Commands
 
 All builds go through CMake into `build/`, driven by `GNUmakefile` (`make help` lists everything):
